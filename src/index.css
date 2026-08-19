@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Urbanist;
+}
+h1{
+  margin: 20px 0;
+  font-size: 50px;
+  text-align: center;
+  text-transform: capitalize;
+}
+.box{
+  margin: 30px;
+  width: 400px;
+  height: 400px;
+  border: 2px solid silver;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-transform: capitalize;
+}
+.box2{
+  margin: 30px;
+  width: 400px;
+  height: 400px;
+  background-color: red;
+  color: white;
+  border: 2px solid silver;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-transform: capitalize;
+}
+.box2 h3{
+  font-size: 25px;
+  text-transform: capitalize;
+}
+.para{
+  padding: 20px;
+  background-color: black;
+}
+.para p{
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+
+
+/* common css starts */
+ul li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+p{
+    margin: 0;
+}
+/* header{
+    position: sticky;
+    top: 39px;
+    z-index: 999;
+} */
+.cmmn-btn{
+    padding: 16px 40px;
+    background-color: rgba(98, 69, 213, 0.2);
+    color: #192252;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: all linear .4s;
+}
+.cmmn-btn:hover{
+    background-color: #6345d5;
+    color: white;
+}
+.container{
+    margin: 0 auto;
+    width: 1320px;
+}
+.flx{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+/* common css ends */

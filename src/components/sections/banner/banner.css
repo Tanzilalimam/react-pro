@@ -1,0 +1,59 @@
+/* banner css starts */
+#banner{
+    /* margin: 115px 120px 0; */
+    margin: 0;
+}
+/* shade css starts */
+.shade-1, .shade-2, .shade-3{
+    position: absolute;
+}
+.shade-1{
+    top: 0;
+    right: 0;
+    z-index: -90;
+}
+.shade-2{
+    top: 0;
+    right: 0%;
+    z-index: -94;
+}
+.shade-3{
+    top: 25%;
+    left: 0;
+    z-index: -94;
+}
+/* shade css ends */
+.banner-part{
+    margin: 115px 120px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 94px;
+}
+h1{
+    margin-top: 9px;
+    width: 503px;
+    color: #192252;
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 110%;
+    text-transform: capitalize;
+    text-align: left;
+}
+
+#banner p{
+    margin-top: 40px;
+    width: 332px;
+    color: #848fac;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 150%;
+}
+.banner-btns{
+    margin-top: 40px;
+    display: flex;
+    gap: 24px;
+}
+.banner-img{
+    width: 683px;
+}
+/* banner css ends */

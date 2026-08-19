@@ -1,0 +1,57 @@
+/* poster css starts */
+#poster{
+    margin-top: 660px;
+    height: 740px;
+    background-color: #201353;
+    position: relative;
+}
+.poster-img{
+    width: 1240px;
+    border-radius: 24px;
+    position: absolute;
+    top: -60%;
+    left: 50%;
+    z-index: 20;
+    transform: translateX(-50%);
+}
+.counter-sec{
+    margin: 100px 0 32px;
+    padding: 48px;
+    width: 100%;
+    max-width: 1240px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    border-radius: 24px;
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.prt{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    text-transform: uppercase;
+}
+.prt h3{
+    font-size: 48px;
+    font-weight: 700;
+}
+.prt p{
+    color: rgba(255, 255, 255, 0.64);
+    font-size: 20px;
+    font-weight: 500;
+}
+p.dash{
+    color: rgba(255, 255, 255, 0.2);
+    width: 2px;
+    height: 32px;
+    font-size: 30px;
+}
+
+/* poster css ends */

@@ -1,0 +1,47 @@
+/* navbar starts */
+.menu{
+    margin: 39px 120px;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(2px);
+}
+.logo img{
+    width: 100%;
+}
+.menu ul{
+    width: 45%;
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+.menu ul li{
+    text-transform: capitalize;
+    font-size: 18px;
+    font-weight: 500;
+}
+.menu ul li a{
+    color: black;
+    transition: all linear .4s;
+    position: relative;
+}
+.menu ul li a:hover{
+    color: blue;
+}
+.menu ul li a::after{
+    content: "";
+    width: 0;
+    height: 2px;
+    background-color: blue;
+    position: absolute;
+    top: 103%;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: all linear .3s;
+}
+.menu ul li a:hover::after{
+    width: 105%;
+}
+
+/* navbar ends */
